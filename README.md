@@ -4,10 +4,10 @@ YUTA ONE 动物健康智能监测仪的中文官网原型，包含产品介绍�
 
 ## 本地预览
 
-在浏览器中打开本目录的 `index.html`。在 macOS 上也可以从仓库根目录运行：
+在浏览器中打开 `index.html`。在 macOS 上也可以从仓库根目录（`website/`）运行：
 
 ```bash
-open website/index.html
+open index.html
 ```
 
 页面使用原生 HTML、CSS 和 JavaScript，可直接打开。
