@@ -1,6 +1,6 @@
 const nav = document.querySelector('#site-nav');
 const menuToggle = document.querySelector('.menu-toggle');
-const mobileLayout = matchMedia('(max-width: 48rem)');
+const mobileLayout = matchMedia('(max-width: 56rem)');
 
 function setMenuOpen(isOpen) {
   menuToggle.setAttribute('aria-expanded', String(isOpen));
@@ -36,13 +36,43 @@ document.addEventListener('keydown', (event) => {
 mobileLayout.addEventListener('change', syncNavigation);
 syncNavigation();
 
+const heroVideo = document.querySelector('#hero-video');
+const filmControl = document.querySelector('#film-control');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+function syncFilmControl() {
+  filmControl.textContent = heroVideo.paused ? filmControl.dataset.play : filmControl.dataset.pause;
+}
+
+function playFilm() {
+  heroVideo.play().catch(syncFilmControl);
+}
+
+heroVideo.addEventListener('play', syncFilmControl);
+heroVideo.addEventListener('pause', syncFilmControl);
+filmControl.addEventListener('click', () => {
+  if (heroVideo.paused) {
+    playFilm();
+  } else {
+    heroVideo.pause();
+  }
+});
+reducedMotion.addEventListener('change', (event) => {
+  if (event.matches) heroVideo.pause();
+});
+
+filmControl.hidden = false;
+heroVideo.controls = false;
+heroVideo.muted = true;
+if (!reducedMotion.matches) playFilm();
+
 const pilotForm = document.querySelector('#pilot-form');
 const formStatus = document.querySelector('#form-status');
 
 pilotForm.addEventListener('submit', (event) => {
   event.preventDefault();
   pilotForm.reset();
-  formStatus.textContent = '表单预览提交成功。此演示未发送或保存资料。';
+  formStatus.textContent = pilotForm.dataset.success;
 });
 
 pilotForm.addEventListener('input', () => {

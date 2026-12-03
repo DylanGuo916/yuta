@@ -1,6 +1,6 @@
 # YUTA 官网
 
-YUTA ONE 动物健康智能监测仪的中文官网原型，包含产品介绍、核心技术、应用场景和试点申请。
+与它科技的中英文官网原型，包含品牌影片、核心技术、应用场景和合作咨询。
 
 ## 本地预览
 
@@ -10,7 +10,7 @@ YUTA ONE 动物健康智能监测仪的中文官网原型，包含产品介绍�
 open index.html
 ```
 
-页面使用原生 HTML、CSS 和 JavaScript，可直接打开。
+页面使用原生 HTML、CSS 和 JavaScript，可直接打开。中文入口为 `index.html`，英文入口为 `en/index.html`。
 
 ## 内容与参考
 
@@ -21,9 +21,11 @@ open index.html
 
 | 文件 | 用途 |
 | --- | --- |
-| `assets/yuta-one-concept.jpg` | 首屏设备图 |
-| `assets/animal-monitoring.jpg` | 伴侣动物场景 |
-| `assets/wildlife-observation.jpg` | 野生动物场景 |
-| `assets/research-observation.jpg` | 实验动物场景 |
+| `assets/yuta-hero.mp4` | 首屏占位视频，中英文页面共用 |
+| `assets/companion-animal-observation.jpg` | 犬猫照护场景 |
+| `assets/dairy-cow-observation.jpg` | 奶牛棚舍场景 |
+| `assets/primate-lab-observation.jpg` | 实验室猴观察场景 |
 
-当前图片为 AI 占位图。换成正式素材后，请同步更新 `index.html` 中的图片描述和示意图说明。技术区波形为概念示意，试点表单仅在本地演示反馈。
+正式宣传片可直接替换同名 MP4。首页会静音循环播放，访客可以暂停。换正式片后，请同步更新中英文页面中的影片说明。
+
+场景图片为 AI 占位图。换成正式素材后，请同步更新中英文页面的图片描述和示意图说明。技术区波形为概念示意，合作表单仅演示提交反馈。
