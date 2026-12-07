@@ -89,7 +89,6 @@ h2 { font-size: clamp(2rem, 3.5vw, 3.55rem); }
   box-shadow: 0 1.25rem 3.5rem #07051f50;
 }
 .film-frame video { display: block; width: 100%; height: 100%; object-fit: contain; }
-.hero-film figcaption { margin-top: .6rem; color: var(--dark-muted); font-size: .8125rem; }
 .film-control {
   position: absolute;
   right: .65rem;
@@ -118,16 +117,15 @@ h2 { font-size: clamp(2rem, 3.5vw, 3.55rem); }
 .signal-shape { display: block; height: 2.1rem; background-color: var(--accent); }
 .heart-shape { clip-path: polygon(0 51%, 19% 51%, 23% 36%, 26% 51%, 34% 51%, 38% 68%, 43% 10%, 49% 89%, 54% 49%, 66% 49%, 71% 30%, 78% 48%, 100% 48%, 100% 55%, 78% 55%, 71% 37%, 66% 56%, 55% 56%, 49% 100%, 43% 22%, 39% 78%, 34% 58%, 25% 58%, 23% 45%, 19% 58%, 0 58%); }
 .breath-shape { height: 1.65rem; clip-path: polygon(0 74%, 9% 69%, 19% 31%, 27% 16%, 35% 29%, 46% 73%, 53% 86%, 61% 78%, 72% 32%, 80% 16%, 87% 25%, 100% 70%, 100% 80%, 87% 34%, 80% 25%, 73% 39%, 62% 86%, 53% 95%, 45% 83%, 34% 37%, 27% 25%, 20% 39%, 10% 78%, 0 83%); }
-.signal-panel figcaption { margin-top: .65rem; color: var(--dark-muted); text-align: right; font-size: .875rem; }
 
-.capabilities, .scenario-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
-.capabilities { margin: clamp(2rem, 4.5vw, 4rem) 0 0; }
+.capabilities, .scenario-list { display: grid; gap: clamp(1rem, 2.5vw, 2rem); }
+.capabilities { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: clamp(2rem, 4.5vw, 4rem) 0 0; }
 .capabilities > div { border-top: 1px solid #9a88d4; padding-top: 1rem; }
 .capabilities dt { font-size: 1.08rem; font-weight: 750; }
 .capabilities dd { margin: .35rem 0 0; color: var(--muted); }
 
 .scenarios { background: #eeebf7; }
-.scenario-list { margin-top: 2rem; }
+.scenario-list { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 2rem; }
 .scenario-card { background: var(--canvas); border: 1px solid var(--line); border-radius: .5rem; overflow: clip; }
 .scenario-image { margin: 0; aspect-ratio: 4 / 3; background: var(--dark); }
 .scenario-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -160,6 +158,10 @@ h2 { font-size: clamp(2rem, 3.5vw, 3.55rem); }
 .site-footer { border-top: 1px solid #ffffff21; }
 .footer-inner { min-height: 5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 .footer-inner > a:last-child { text-underline-offset: .2em; }
+
+@media (min-width: 72rem) {
+  .scenario-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 
 @media (max-width: 56rem) {
   .header-inner { flex-wrap: wrap; gap: 0 1rem; min-height: 4rem; }

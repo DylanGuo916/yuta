@@ -42,12 +42,11 @@
         </div>
         <figure class="hero-film">
           <div class="film-frame">
-            <video id="hero-video" width="1280" height="720" controls muted loop playsinline preload="none" poster="assets/companion-animal-observation.jpg" aria-label="YUTA 品牌影片预览">
+            <video id="hero-video" width="1280" height="720" controls muted loop playsinline preload="none" poster="assets/companion-animal-observation.jpg" aria-label="YUTA 品牌影片">
               <source src="assets/yuta-hero.mp4" type="video/mp4">
             </video>
             <button type="button" class="film-control" id="film-control" aria-controls="hero-video" data-play="播放视频" data-pause="暂停视频" hidden>播放视频</button>
           </div>
-          <figcaption>品牌影片预览</figcaption>
         </figure>
       </div>
     </section>
@@ -61,9 +60,8 @@
             <p class="section-intro">以毫米波获取物理信号，结合信号处理与模型分析，研究动物的状态如何随时间和环境变化。</p>
           </div>
           <figure class="signal-panel">
-            <div class="signal-row"><span>观测信号</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
-            <div class="signal-row"><span>变化趋势</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
-            <figcaption>概念示意</figcaption>
+            <div class="signal-row"><span>信号采集</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
+            <div class="signal-row"><span>状态解析</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
           </figure>
         </div>
         <dl class="capabilities">
@@ -93,8 +91,8 @@
               <img src="assets/dairy-cow-observation.jpg" width="960" height="720" loading="lazy" alt="一只黑白花奶牛站在有自然光的棚舍里">
             </figure>
             <details open>
-              <summary>畜牧与马匹管理</summary>
-              <p>面向牧场和马匹照护机构，以奶牛在棚舍内、马在马厩中的日常状态为例，探索在熟悉的环境中开展低干扰观察。</p>
+              <summary>畜牧管理</summary>
+              <p>面向牧场和养殖机构，以奶牛为例，探索如何在日常饲养环境中记录动物休息与活动的变化，为牧场管理和日常照护提供参考。</p>
             </details>
           </article>
           <article class="scenario-card">
@@ -106,6 +104,15 @@
               <p>面向科研机构，以实验室中对猴的观察为例，探索如何记录动物状态随时间的变化，为研究人员回看和比较提供资料。</p>
             </details>
           </article>
+          <article class="scenario-card">
+            <figure class="scenario-image">
+              <img src="assets/wildlife-observation.jpg" width="960" height="720" loading="lazy" alt="一只鹿站在林间草地上">
+            </figure>
+            <details open>
+              <summary>野生动物救护与康复</summary>
+              <p>面向野生动物救护中心和保育机构，探索以非接触方式记录获救动物在康复期间的休息与活动变化，帮助救护团队回看恢复过程。</p>
+            </details>
+          </article>
         </div>
       </div>
     </section>
@@ -114,9 +121,9 @@
       <div class="container section-grid">
         <div>
           <p class="section-label">关于与它</p>
-          <h2 id="about-title">让照护更及时</h2>
+          <h2 id="about-title">让更多生命得到更早的关注</h2>
         </div>
-        <p class="section-intro">与它科技希望让更多动物的生命变化得到更早的关注。我们从真实的照护与研究场景做起，逐步建立面向多物种的生命状态观测能力，让结果可以被记录、回看与验证。</p>
+        <p class="section-intro">我们希望让生命状态观测成为动物照护与科研的基础能力。从动物医院、牧场到实验室，让更多物种的生命变化可以被记录、回看和理解，为更及时的照护与可复核的研究提供依据。</p>
       </div>
     </section>
 
@@ -139,8 +146,9 @@
               <select name="scenario" required>
                 <option value="">请选择</option>
                 <option value="companion">伴侣动物照护</option>
-                <option value="livestock">畜牧与马匹管理</option>
+                <option value="livestock">畜牧管理</option>
                 <option value="research">动物科研</option>
+                <option value="wildlife">野生动物救护与康复</option>
                 <option value="other">其他</option>
               </select>
             </label>

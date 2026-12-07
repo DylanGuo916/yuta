@@ -40,12 +40,11 @@
         </div>
         <figure class="hero-film">
           <div class="film-frame">
-            <video id="hero-video" width="1280" height="720" controls muted loop playsinline preload="none" poster="../assets/companion-animal-observation.jpg" aria-label="YUTA brand film preview">
+            <video id="hero-video" width="1280" height="720" controls muted loop playsinline preload="none" poster="../assets/companion-animal-observation.jpg" aria-label="YUTA brand film">
               <source src="../assets/yuta-hero.mp4" type="video/mp4">
             </video>
             <button type="button" class="film-control" id="film-control" aria-controls="hero-video" data-play="Play video" data-pause="Pause video" hidden>Play video</button>
           </div>
-          <figcaption>Brand film preview</figcaption>
         </figure>
       </div>
     </section>
@@ -59,9 +58,8 @@
             <p class="section-intro">We use millimeter-wave sensing, signal processing, and modeling to study how an animal’s condition changes over time and across settings.</p>
           </div>
           <figure class="signal-panel">
-            <div class="signal-row"><span>Observed signal</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
-            <div class="signal-row"><span>Trend over time</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
-            <figcaption>Concept illustration</figcaption>
+            <div class="signal-row"><span>Signal acquisition</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
+            <div class="signal-row"><span>State analysis</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
           </figure>
         </div>
         <dl class="capabilities">
@@ -91,8 +89,8 @@
               <img src="../assets/dairy-cow-observation.jpg" width="960" height="720" loading="lazy" alt="A black-and-white dairy cow standing in a naturally lit barn">
             </figure>
             <details open>
-              <summary>Livestock and Equine Care</summary>
-              <p>We explore ways to observe dairy cows in barns and horses in stables while minimizing disruption to their daily routines.</p>
+              <summary>Livestock Management</summary>
+              <p>Using dairy cows as an example, we explore how to track changes in rest and activity in familiar barn settings, giving farm teams a record they can review for daily care and management.</p>
             </details>
           </article>
           <article class="scenario-card">
@@ -104,6 +102,15 @@
               <p>In laboratory settings, we explore ways to track changes in monkeys over time so researchers can review and compare their observations.</p>
             </details>
           </article>
+          <article class="scenario-card">
+            <figure class="scenario-image">
+              <img src="../assets/wildlife-observation.jpg" width="960" height="720" loading="lazy" alt="A deer standing in a grassy woodland clearing">
+            </figure>
+            <details open>
+              <summary>Wildlife Rescue and Rehabilitation</summary>
+              <p>We explore non-contact ways to record changes in how rescued wildlife rest and move, helping rehabilitation teams review an animal’s recovery over time.</p>
+            </details>
+          </article>
         </div>
       </div>
     </section>
@@ -112,9 +119,9 @@
       <div class="container section-grid">
         <div>
           <p class="section-label">About YUTA</p>
-          <h2 id="about-title">Earlier observations for more timely care</h2>
+          <h2 id="about-title">A future where more animals get care sooner</h2>
         </div>
-        <p class="section-intro">We want subtle changes in animals to be noticed sooner. We start with practical questions in care and research and work toward observations across species that people can record, review, and verify.</p>
+        <p class="section-intro">We envision a future where observing changes in animals is a routine part of care and research. From veterinary clinics to farms and laboratories, we want changes across species to be easier to record, review, and understand, so care teams can act sooner and researchers can verify what they observe.</p>
       </div>
     </section>
 
@@ -137,8 +144,9 @@
               <select name="scenario" required>
                 <option value="">Select a setting</option>
                 <option value="companion">Companion Animal Care</option>
-                <option value="livestock">Livestock and Equine Care</option>
+                <option value="livestock">Livestock Management</option>
                 <option value="research">Animal Research</option>
+                <option value="wildlife">Wildlife Rescue and Rehabilitation</option>
                 <option value="other">Other</option>
               </select>
             </label>
