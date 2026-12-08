@@ -53,16 +53,17 @@
 
     <section class="technology" id="technology" aria-labelledby="tech-title">
       <div class="container section-spaced">
-        <div class="section-grid">
-          <div>
+        <div class="technology-banner">
+          <picture class="technology-art">
+            <source media="(max-width: 48rem)" srcset="assets/product-outline-mobile.webp">
+            <img src="assets/product-outline.webp" width="1671" height="941" loading="lazy" alt="深蓝底色上的与它科技设备银白轮廓">
+          </picture>
+          <div class="technology-copy">
             <p class="section-label">核心技术</p>
             <h2 id="tech-title">从物理信号<br>理解生命状态</h2>
             <p class="section-intro">以毫米波获取物理信号，结合信号处理与模型分析，研究动物的状态如何随时间和环境变化。</p>
+            <p class="technology-process">信号采集 <span aria-hidden="true">→</span> 状态解析</p>
           </div>
-          <figure class="signal-panel">
-            <div class="signal-row"><span>信号采集</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
-            <div class="signal-row"><span>状态解析</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
-          </figure>
         </div>
         <dl class="capabilities">
           <div><dt>非接触式观测</dt><dd>从动物所处的环境中获取信号，探索减少佩戴和保定带来的干扰。</dd></div>

@@ -51,16 +51,17 @@
 
     <section class="technology" id="technology" aria-labelledby="tech-title">
       <div class="container section-spaced">
-        <div class="section-grid">
-          <div>
+        <div class="technology-banner">
+          <picture class="technology-art">
+            <source media="(max-width: 48rem)" srcset="../assets/product-outline-mobile.webp">
+            <img src="../assets/product-outline.webp" width="1671" height="941" loading="lazy" alt="Silver outline of the YUTA device on a deep blue background">
+          </picture>
+          <div class="technology-copy">
             <p class="section-label">Technology</p>
             <h2 id="tech-title">From physical signals to animal observations</h2>
             <p class="section-intro">We use millimeter-wave sensing, signal processing, and modeling to study how an animal’s condition changes over time and across settings.</p>
+            <p class="technology-process">Signal acquisition <span aria-hidden="true">→</span> State analysis</p>
           </div>
-          <figure class="signal-panel">
-            <div class="signal-row"><span>Signal acquisition</span><span class="signal-shape heart-shape" aria-hidden="true"></span></div>
-            <div class="signal-row"><span>State analysis</span><span class="signal-shape breath-shape" aria-hidden="true"></span></div>
-          </figure>
         </div>
         <dl class="capabilities">
           <div><dt>Non-contact observation</dt><dd>We explore how to collect signals from an animal’s surroundings while reducing the need for wearable sensors and restraint.</dd></div>
